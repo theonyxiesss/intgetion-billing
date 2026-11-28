@@ -1,6 +1,6 @@
 {
   "name": "@intgetion/billing",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": false,
   "description": "Crypto payments for INTGETION JOB LIST: wallet checkout, transfer verification, sanctions screening, escrow helpers.",
   "license": "UNLICENSED",
@@ -19,7 +19,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.1.0",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
